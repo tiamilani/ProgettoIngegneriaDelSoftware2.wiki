@@ -11,3 +11,5 @@ saranno i futuri studenti.
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Aree-tematiche
 ### API e struttura progetto
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/API-e-struttura-progetto
+### Autori
+https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Autori
