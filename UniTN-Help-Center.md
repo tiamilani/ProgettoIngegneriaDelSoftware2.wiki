@@ -7,4 +7,5 @@ un’applicazione di messaggistica come Telegram. La nostra applicazione sarà
 rivolta principalmente agli studenti al primo anno di Università o a coloro che
 saranno i futuri studenti.
 
-
+### API e struttura progetto
+https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/API-e-struttura-progetto
