@@ -1,5 +1,3 @@
-# Aree tematiche
-
 Le aree tematiche trattate sono state decise con il coinvolgimento di un centinaio
 di altri studenti di diverse facoltà, ai quali abbiamo chiesto di esprimere le
 loro opinioni. Di seguito riportiamo la presentazione delle diverse aree da noi
