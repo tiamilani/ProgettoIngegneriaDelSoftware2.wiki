@@ -13,5 +13,7 @@ https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Aree-tematiche
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/API-e-struttura-progetto
 ### Struttura specifica delle pagine
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Struttura-specifica-delle-pagine
+### Suddivisione del carico lavorativo
+https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Suddivisione-del-carico-lavorativo
 ### Autori
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Autori
