@@ -15,7 +15,7 @@ https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Suddivisione-de
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Autori
 ### Mockup
 bot telegram: https://pr.to/GFMR2L/
-
+bot web: https://pr.to/OVO6RJ/
 ### workflow
 Il workflof utilizato è descritto a questo link: https://www.atlassian.com/git/tutorials/comparing-workflows
 ![](https://wac-cdn.atlassian.com/dam/jcr:21cf772d-2ba5-4686-8259-fcd6fd2311df/05.svg?cdnVersion=ht)
