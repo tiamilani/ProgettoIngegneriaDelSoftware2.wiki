@@ -13,3 +13,7 @@ https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Struttura-speci
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Suddivisione-del-carico-lavorativo
 ### Autori
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Autori
+
+### workflow
+Il workflof utilizato è descritto a questo link: https://www.atlassian.com/git/tutorials/comparing-workflows
+![](https://wac-cdn.atlassian.com/dam/jcr:21cf772d-2ba5-4686-8259-fcd6fd2311df/05.svg?cdnVersion=ht)
