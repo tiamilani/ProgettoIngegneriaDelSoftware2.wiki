@@ -1,4 +1,4 @@
-Le aree tematiche trattate sono state decise con il coinvolgimento di un centinaio
+Le aree tematiche trattate sono state decise con il coinvolgimento
 di altri studenti di diverse facoltà, ai quali abbiamo chiesto di esprimere le
 loro opinioni in un google form. 
 
