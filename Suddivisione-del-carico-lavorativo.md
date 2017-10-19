@@ -60,7 +60,7 @@ Damiano Sartori:
 - Eventi
 
 Brugiolo Federico:
-- implementazione funzioni web e bot
+- Implementazione funzioni web e bot
 
 ## MileVFinal
 MileVFinal comprende l’implementazione di tutte le parti sviluppate fino ad ora ed in più la risoluzione di bug e la struttura definitiva del bot e della pagina web
