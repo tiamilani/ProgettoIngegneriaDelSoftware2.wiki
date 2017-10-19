@@ -63,7 +63,7 @@ Damiano Sartori:
 Brugiolo Federico:
 - Info prof
 
-MileVFinal
+## MileVFinal
 MileVFinal comprende l’implementazione di tutte le parti sviluppate fino ad ora ed in più la risoluzione di bug e la struttura definitiva del bot e della pagina web
 
 La MileVFinal dovrà essere completata entro e non oltre la mattina del 11 dicembre
