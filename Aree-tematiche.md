@@ -2,6 +2,8 @@ Le aree tematiche trattate sono state decise con il coinvolgimento
 di altri studenti di diverse facoltà, ai quali abbiamo chiesto di esprimere le
 loro opinioni in un google form. 
 
+![](https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/blob/master/graph.png)
+
 Di seguito riportiamo la presentazione delle diverse aree da noi
 identificate e una loro breve spiegazione.
 
