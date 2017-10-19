@@ -4,6 +4,10 @@ Il progetto del corso di Ingegneria del Software 2 che abbiamo deciso di svilupp
 Intendiamo quindi costruire un bot con interfaccia grafica da utilizzare tramite browser o da integrare in un’applicazione di messaggistica come Telegram. 
 La nostra applicazione sarà rivolta principalmente agli studenti al primo anno di Università o a coloro che saranno i futuri studenti.
 
+### Mockup
+bot telegram: https://pr.to/GFMR2L/
+
+bot web: https://pr.to/OVO6RJ/
 ### Aree tematiche
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Aree-tematiche
 ### API e struttura progetto
@@ -14,9 +18,6 @@ https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Struttura-speci
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Suddivisione-del-carico-lavorativo
 ### Autori
 https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Autori
-### Mockup
-bot telegram: https://pr.to/GFMR2L/
-bot web: https://pr.to/OVO6RJ/
-### workflow
+### Workflow
 Il workflof utilizato è descritto a questo link: https://www.atlassian.com/git/tutorials/comparing-workflows
 ![](https://wac-cdn.atlassian.com/dam/jcr:21cf772d-2ba5-4686-8259-fcd6fd2311df/05.svg?cdnVersion=ht)
