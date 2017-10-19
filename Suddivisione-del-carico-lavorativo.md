@@ -41,7 +41,6 @@ MileV2 comprende tutte le funzionalità aggiuntive che abbiamo intenzione di ins
 - Mensa
 - Documenti
 - Eventi
-- Info prof
 
 La MileV2 dovrà essere completata entro e non oltre la mattina del 3 dicembre
 Il giorno 3 dicembre vi sarà il merge complessivo del codice
@@ -61,7 +60,7 @@ Damiano Sartori:
 - Eventi
 
 Brugiolo Federico:
-- Info prof
+- implementazione funzioni web e bot
 
 ## MileVFinal
 MileVFinal comprende l’implementazione di tutte le parti sviluppate fino ad ora ed in più la risoluzione di bug e la struttura definitiva del bot e della pagina web
