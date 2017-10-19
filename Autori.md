@@ -6,5 +6,4 @@ Damiano Sartori
 Federico Brugiolo
 
 Mattia Milani
-
-Ottobre - Dicembre 2017
+- scrum master
