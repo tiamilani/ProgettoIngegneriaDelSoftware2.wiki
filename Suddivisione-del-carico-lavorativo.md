@@ -1,6 +1,6 @@
-Utilizzando le informazioni ottenute da una prima pesatura della complessità delle aree e i dati ottenuti dagli studenti universitari per quanto riguarda ciò che potrebbe servigli è stato eleaborato il seguente schema temporale di lavoro (Visibile in modo schematico attraverso il file presente nel repository):
+Utilizzando le informazioni ottenute da una prima pesatura della complessità delle aree e i dati ottenuti dagli studenti universitari per quanto riguarda ciò che potrebbe servigli, è stato elaborato il seguente schema temporale di lavoro (visibile in modo schematico attraverso il file presente nel repository):
 
-vi saranno 3 MILESTONES
+Vi saranno 3 MILESTONES
 
 ## MileV1
 MileV1 comprende gli elementi base che dovranno obbligatoriamente essere nella versione base del software 
@@ -28,7 +28,7 @@ Andrea Fadi:
 
 Damiano Sartori:
 - How to
-- implementazione di tutte le parti sviluppate entro il 31 ottobre nella v1 del progeto dal punto di vista del sito web
+- Implementazione di tutte le parti sviluppate entro il 31 ottobre nella v1 del progetto dal punto di vista del sito web
 - Test 
 
 Brugiolo Federico:
@@ -68,7 +68,7 @@ MileVFinal comprende l’implementazione di tutte le parti sviluppate fino ad or
 
 La MileVFinal dovrà essere completata entro e non oltre la mattina del 11 dicembre
 Il giorno 11 Dicembre andrà fatto il merge definitivo del codice nel branch master
-il giorno 12 dovrà essere costruita la presentazione da mostrare durante l’esposizione
+Il giorno 12 dovrà essere costruita la presentazione da mostrare durante l’esposizione
 
 Verrà utilizzata una tecnica di pair programming
 Mattia Milani e Andrea Fadi:
