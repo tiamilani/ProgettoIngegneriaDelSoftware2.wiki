@@ -46,8 +46,7 @@ Un utente potrà quindi:
 
 - ## Scadenze
 Una delle cose che è maggiormente emersa dall’opinione degli studenti è che le
-scadenze per la presentazione dei documenti all’Università o all’Opera Univer-
-sitaria non sono sempre di facile accesso. 
+scadenze per la presentazione dei documenti all'Università o all'Opera Universitaria non sono sempre di facile accesso. 
 
 Per informarsi e ricordarsi le date è necessario consultare ogni singolo bando in ogni sua voce. 
 
