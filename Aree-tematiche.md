@@ -45,7 +45,7 @@ Un utente potrà quindi:
   - visualizzare la posizione di determinati luoghi di interesse della città
 
 - ## Scadenze
-### La sezione scadenze non includerà più la sezione in cui l'utente potrà impostare le proprie scadenze perchè a causa di motivi di complessità
+### La sezione scadenze non includerà più la sezione in cui l'utente potrà impostare le proprie scadenze perchè a causa di motivi di complessità non sarebbe più possibile consegnare la sezione terminata per la data di fine progetto
 
 Una delle cose che è maggiormente emersa dall’opinione degli studenti è che le
 scadenze per la presentazione dei documenti all'Università o all'Opera Universitaria non sono sempre di facile accesso. 
