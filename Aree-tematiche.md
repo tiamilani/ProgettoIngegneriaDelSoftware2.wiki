@@ -45,6 +45,8 @@ Un utente potrà quindi:
   - visualizzare la posizione di determinati luoghi di interesse della città
 
 - ## Scadenze
+### La sezione scadenze non includerà più la sezione in cui l'utente potrà impostare le proprie scadenze perchè a causa di motivi di complessità
+
 Una delle cose che è maggiormente emersa dall’opinione degli studenti è che le
 scadenze per la presentazione dei documenti all'Università o all'Opera Universitaria non sono sempre di facile accesso. 
 
@@ -58,6 +60,7 @@ Le operazioni di maggiore rilievo saranno:
   - impostare scadenze e timer, fornendo quindi la possibilità di personalizzare in base alle esigenze le informazioni fornite
 
 - ## Documenti
+### Documenti non viene più implementata per un fattore di complessità
 Anche i documenti che trattano di borse di studio, bandi erasmus e posti alloggio
 non sono sempre facilmente raggiungibili. 
 
@@ -81,6 +84,8 @@ Sarà quindi possibile:
 riguardanti altre facoltà
 
 - ## Mensa
+### La sezione mensa si limiterà alla mensa più vicina per motivi di copyright
+
 Sapere qual è la mensa più vicina e vedere la situazione in tempo reale delle code
 nelle mense sono due argomenti di costante interesse per tutti gli studenti, dagli
 ultimi iscritti, che potrebbero non conoscere l’esistenza di una mensa a pochi
@@ -93,6 +98,7 @@ Grazie all’applicazione, uno studente può:
 telecamere
 
 - ## Eventi
+### Questa sezione non verrà più implementata per lasciare spazio a sezioni che riteniamo più importanti
 Punto di minore importanza per quanto riscontrato dai sondaggi ma comunque
 discretamente richiesto. 
 
