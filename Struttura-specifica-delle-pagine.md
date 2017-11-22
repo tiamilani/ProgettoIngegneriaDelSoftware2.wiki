@@ -16,20 +16,24 @@ Ora se vogliamo dividere più nello specifico, le singole sezioni da un punto di
 - L’utente selezionando un determinato pulsante potrà decidere di visualizzare la lista di determinati luoghi di trento, questi saranno principalmente biblioteche, sedi universitarie, mense, copisterie e studentati (ma probabilmente ne verranno aggiunti anche altri)
 
 ### Scadenze:	
+### Non più implementata la sezione di scadenza specifica per complessità di gestione troppo elevata con il database
 - Qui in base alla selezione dell’utente verranno mostrate le scadenze relative a  bandi come quello dell’opera universitaria per la presentazione dei documenti riguardanti la borsa di studio ed il posto alloggio, oppure le scadenze presenti nei bandi Erasmus ed Erasmus+ definiti dall'università 
 - Un utente inoltre potrà impostare delle proprie scadenze
 
 ### Documenti:	
+### Non più implementata per lasciare spazio ad altre sezioni
 - Qui, sempre in base alla selezione dell’utente, verranno inviati direttamente i file pdf del bando che si desidera leggere
 
 ### Avvisi:
 - Un semplice bottone per la scelta della facoltà che mostrerà gli avvisi del giorno presenti nei tabelloni di quella facoltà
 
 ### Mensa:
+### Non è più possibile implementare la parte relativa alle telecamere per motivi di copyright
 - Mostrare le mense più vicine
 - Mostrare attraverso le telecamere (ove possibile) la situazione aggiornata della coda
 
 ### Eventi:
+### Non più implementata per lasciare spazio ad altre sezioni
 - Eventi organizzati dall’università
 - Eventi presenti su Facebook ed organizzati a Trento
 
