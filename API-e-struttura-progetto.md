@@ -1,12 +1,12 @@
 ## API e strumenti utilizzati:
 Questo è un elenco delle API e degli strumenti che verranno utilizzati nella realizzazione del progetto:
   - Google Maps API - https://developers.google.com/maps/
-  - Facebook API - https://developers.facebook.com/
+  - ~~ Facebook API ~~ - https://developers.facebook.com/
   - Telegram API - https://core.telegram.org/api
-  - API.AI - https://dialogflow.com/
+  - ~~ API.AI ~~ - https://dialogflow.com/
   - Node JS - https://nodejs.org/it/
   - Heroku - https://www.heroku.com/
-  - ZenHub - https://www.zenhub.com/
+  - ZenHub - https://www.zenhub.com/ link al nostro progetto: https://app.zenhub.com/workspace/o/tiamilani/progettoingegneriadelsoftware2/boards?repos=106597592
   - MongoDB - https://www.mongodb.com/
 
 
@@ -17,6 +17,8 @@ Il progetto (bot Telegram / UI) verrà diviso in sezioni, in ognuna delle quali 
 - Le API di Telegram verranno utilizzate per la chat con il bot, in maniera da poter effettuare differenti richieste a seconda delle necessità dell'utente.
 
 ### Trasporti:
+I percorsi non vengono calcolati tramite google maps ma attraverso il database ricostruito dai csv di trentino trasporti
+
 - API utilizzate:
   - Google Maps Directions API: fornisce un metodo per il calcolo di un percorso tra due posizioni; include anche la possibilità di scegliere il mezzo utilizzato per lo spostamento (auto, mezzi pubblici, a piedi ...).
   - Google Maps Distance Matrix API: fornisce un metodo per il calcolo di un percorso tra più posizioni.
@@ -29,6 +31,8 @@ Il progetto (bot Telegram / UI) verrà diviso in sezioni, in ognuna delle quali 
 - Grazie alle API fornite da Google Maps sarà possibile ricavare la posizione dell'utente, dei vari luoghi utili agli studenti (biblioteche, mense, copisterie ...) e il percorso ottimale per raggiungere tale posizione.
 
 ### Eventi:
+### Sezione non più implementata
+
 - API utilizzate:
   - Le stesse API di Google Maps utilizzate in TRASPORTI.
   - Facebook Places Graph API: fornisce un metodo per ottenere i vari eventi (manifestazioni, convegni, incontri, feste ...) organizzati nella zona limitrofa rispetto alla posizione dell'utente.
