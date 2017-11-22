@@ -1,9 +1,9 @@
 ## API e strumenti utilizzati:
 Questo è un elenco delle API e degli strumenti che verranno utilizzati nella realizzazione del progetto:
   - Google Maps API - https://developers.google.com/maps/
-  - ~~ Facebook API ~~ - https://developers.facebook.com/
+  -  F̶a̶c̶e̶b̶o̶o̶k̶ ̶A̶P̶I̶ - https://developers.facebook.com/
   - Telegram API - https://core.telegram.org/api
-  - ~~ API.AI ~~ - https://dialogflow.com/
+  -  A̶P̶I̶.̶A̶I̶ - https://dialogflow.com/
   - Node JS - https://nodejs.org/it/
   - Heroku - https://www.heroku.com/
   - ZenHub - https://www.zenhub.com/ link al nostro progetto: https://app.zenhub.com/workspace/o/tiamilani/progettoingegneriadelsoftware2/boards?repos=106597592
