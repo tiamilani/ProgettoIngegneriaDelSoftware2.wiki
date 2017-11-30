@@ -11,7 +11,7 @@ GitHub Pages: https://tiamilani.github.io/ProgettoIngegneriaDelSoftware2/
 Bot: https://t.me/UniTNHelp_bot
 
 ### Gestione progetto
-ZenHub: 
+ZenHub: https://app.zenhub.com/workspace/o/tiamilani/progettoingegneriadelsoftware2/boards?repos=106597592
 
 ### Mockup
 bot telegram: https://pr.to/GFMR2L/
