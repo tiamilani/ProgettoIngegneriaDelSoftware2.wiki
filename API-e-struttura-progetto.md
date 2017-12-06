@@ -1,3 +1,6 @@
+## Documentazione
+Link per acccedere alla documentazione costruita su Apiary: https://unitnhelpbot.docs.apiary.io/#
+
 ## API e strumenti utilizzati:
 Questo è un elenco delle API e degli strumenti che verranno utilizzati nella realizzazione del progetto:
   - Google Maps API - https://developers.google.com/maps/
