@@ -12,6 +12,7 @@ Questo è un elenco delle API e degli strumenti che verranno utilizzati nella re
   - ZenHub - https://www.zenhub.com/ link al nostro progetto: https://app.zenhub.com/workspace/o/tiamilani/progettoingegneriadelsoftware2/boards?repos=106597592
   - [NOT USED] MongoDB - https://www.mongodb.com/
   - MySQL
+  - Jest - https://facebook.github.io/jest/
 
 
 ## Struttura del progetto:
