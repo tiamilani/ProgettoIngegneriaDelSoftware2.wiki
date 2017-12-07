@@ -4,13 +4,14 @@ Link per acccedere alla documentazione costruita su Apiary: https://unitnhelpbot
 ## API e strumenti utilizzati:
 Questo è un elenco delle API e degli strumenti che verranno utilizzati nella realizzazione del progetto:
   - Google Maps API - https://developers.google.com/maps/
-  -  F̶a̶c̶e̶b̶o̶o̶k̶ ̶A̶P̶I̶ - https://developers.facebook.com/
+  - [NOT USED] Facebook API - https://developers.facebook.com/
   - Telegram API - https://core.telegram.org/api
-  -  A̶P̶I̶.̶A̶I̶ - https://dialogflow.com/
+  - [NOT USED] API.AI - https://dialogflow.com/
   - Node JS - https://nodejs.org/it/
   - Heroku - https://www.heroku.com/
   - ZenHub - https://www.zenhub.com/ link al nostro progetto: https://app.zenhub.com/workspace/o/tiamilani/progettoingegneriadelsoftware2/boards?repos=106597592
-  - MongoDB - https://www.mongodb.com/
+  - [NOT USED] MongoDB - https://www.mongodb.com/
+  - MySQL
 
 
 ## Struttura del progetto:
@@ -20,7 +21,7 @@ Il progetto (bot Telegram / UI) verrà diviso in sezioni, in ognuna delle quali 
 - Le API di Telegram verranno utilizzate per la chat con il bot, in maniera da poter effettuare differenti richieste a seconda delle necessità dell'utente.
 
 ### Trasporti:
-I percorsi non vengono calcolati tramite google maps ma attraverso il database ricostruito dai csv di trentino trasporti
+### I percorsi non vengono calcolati tramite Google Maps, ma attraverso il database ricostruito dai CSV di Trentino Trasporti Esercizio.
 
 - API utilizzate:
   - Google Maps Directions API: fornisce un metodo per il calcolo di un percorso tra due posizioni; include anche la possibilità di scegliere il mezzo utilizzato per lo spostamento (auto, mezzi pubblici, a piedi ...).
@@ -30,8 +31,8 @@ I percorsi non vengono calcolati tramite google maps ma attraverso il database r
 
 ### Luoghi utili:
 - API utilizzate:
-  - Le stesse utilizzate in TRASPORTI.
-- Grazie alle API fornite da Google Maps sarà possibile ricavare la posizione dell'utente, dei vari luoghi utili agli studenti (biblioteche, mense, copisterie ...) e il percorso ottimale per raggiungere tale posizione.
+  - Google Maps Places API: fornisce dei metodi per ottenere i luoghi e le relative informazioni (indirizzo, orari...).
+- Grazie alle API fornite da Google Maps sarà possibile ricavare la posizione dell'utente, dei vari luoghi utili agli studenti (biblioteche, mense, copisterie ...).
 
 ### Eventi:
 ### Sezione non più implementata
@@ -43,5 +44,5 @@ I percorsi non vengono calcolati tramite google maps ma attraverso il database r
 
 ### Mensa:
 - API utilizzate:
-  - Le stesse API di Google Maps utilizzate in TRASPORTI.
-- Grazie alle API fornite da Google Maps sarà possibile ottenere il percorso migliore per raggiungere le mense dell'opera universitaria nella zona di Trento.
+  - Le stesse API di Google Maps utilizzate in LUOGHI UTILI.
+- Grazie alle API fornite da Google Maps sarà possibile ricavare la posizione dell'utente e delle mense dell'Opera Universitaria nella zona di Trento.
