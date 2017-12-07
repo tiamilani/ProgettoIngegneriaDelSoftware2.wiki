@@ -8,8 +8,7 @@ Di seguito riportiamo la presentazione delle diverse aree da noi
 identificate e una loro breve spiegazione.
 
 - ## Trasporti
-### La sezione trasporti riguarda esclusivamente gli autobus di Trentino Trasporti Esercizio.
-Non è stato possibile implementare le funzioni per i treni a causa di mancata disponibilità di OpenData.
+### La sezione trasporti riguarda esclusivamente gli autobus di Trentino Trasporti Esercizio. Non è stato possibile implementare le funzioni per i treni a causa di mancata disponibilità di OpenData.
 
 C’è sempre molta confusione sui trasporti, specialmente per i nuovi studenti
 dell’Università. 
