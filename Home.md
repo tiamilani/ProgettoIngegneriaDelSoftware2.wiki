@@ -13,20 +13,11 @@ Bot: https://t.me/UniTNHelp_bot
 ### Gestione progetto
 ZenHub: https://app.zenhub.com/workspace/o/tiamilani/progettoingegneriadelsoftware2/boards?repos=106597592
 
-### Mockup
+### Mockup [NOT AVAILABLE]
 bot telegram: https://pr.to/GFMR2L/
 
 bot web: https://pr.to/OVO6RJ/
-### Aree tematiche
-https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Aree-tematiche
-### API e struttura progetto
-https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/API-e-struttura-progetto
-### Struttura specifica delle pagine
-https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Struttura-specifica-delle-pagine
-### Suddivisione del carico lavorativo
-https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Suddivisione-del-carico-lavorativo
-### Autori
-https://github.com/tiamilani/ProgettoIngegneriaDelSoftware2/wiki/Autori
+
 ### Workflow
 Il workflof utilizato è gitflow, descritto qui: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 ![](https://wac-cdn.atlassian.com/dam/jcr:21cf772d-2ba5-4686-8259-fcd6fd2311df/05.svg?cdnVersion=ht)
