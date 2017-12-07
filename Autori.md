@@ -1,10 +1,11 @@
 # Autori
 Andrea Fadi
-- sezione Mezzi
+- Sezione Mezzi
 - Sezione mensa più vicina
 - Api heroku
 - Gestione database
 - Implementazione bot telegram
+- Sezione scadenze
 
 Damiano Sartori
 - Sezione HowTo
@@ -13,11 +14,10 @@ Damiano Sartori
 
 Federico Brugiolo
 - Sezione Avvisi
-- Sezione scadenze
 - Api Heroku
 
 Mattia Milani
 - Sezione Luoghi utili
 - Implementazione web
 - Struttura api Heroku
-- scrum master
+- Scrum master
